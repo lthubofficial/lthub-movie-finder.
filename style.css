@@ -1,0 +1,50 @@
+/* LT Hub™ Movie Finder
+   Brand: Black, Gold and White
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #111111;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 2px solid #C9A84C;
+}
+
+header h1 {
+    color: #C9A84C;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main h2 {
+    color: #C9A84C;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+main p {
+    color: #DDDDDD;
+    font-size: 16px;
+}
