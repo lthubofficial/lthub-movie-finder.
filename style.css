@@ -1,5 +1,5 @@
 /* LT Hub™ Movie Finder
-   Brand: Black, Gold and White
+   Black, Gold and White
 */
 
 * {
@@ -9,14 +9,15 @@
 }
 
 body {
-    background-color: #0A0A0A;
+    background: #0A0A0A;
     color: #FFFFFF;
     font-family: Arial, sans-serif;
     line-height: 1.6;
+    min-height: 100vh;
 }
 
 header {
-    background-color: #111111;
+    background: #111111;
     padding: 30px 20px;
     text-align: center;
     border-bottom: 2px solid #C9A84C;
@@ -34,17 +35,86 @@ header p {
 }
 
 main {
+    max-width: 900px;
+    margin: auto;
     padding: 40px 20px;
+}
+
+.search-section {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.search-section h2,
+.results-section h2 {
+    color: #C9A84C;
+    margin-bottom: 12px;
+}
+
+.search-section p {
+    color: #DDDDDD;
+    margin-bottom: 25px;
+}
+
+#search-form {
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+    margin: auto;
+}
+
+#movie-search {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #C9A84C;
+    border-radius: 6px;
+    background: #1A1A1A;
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+#search-form button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 6px;
+    background: #C9A84C;
+    color: #0A0A0A;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#search-form button:hover {
+    background: #E0BD62;
+}
+
+.results-section {
     text-align: center;
 }
 
-main h2 {
-    color: #C9A84C;
-    font-size: 24px;
-    margin-bottom: 15px;
+#movie-results {
+    margin-top: 20px;
+    color: #DDDDDD;
 }
 
-main p {
-    color: #DDDDDD;
-    font-size: 16px;
+footer {
+    padding: 25px 15px;
+    text-align: center;
+    color: #AAAAAA;
+    border-top: 1px solid #333333;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    #search-form {
+        flex-direction: column;
+    }
+
+    #search-form button {
+        width: 100%;
+    }
 }
