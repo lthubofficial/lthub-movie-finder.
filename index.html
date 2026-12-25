@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0A0A0A">
+    <meta name="description" content="Discover African and international cinema with LT Hub Movie Finder.">
     <title>LT Hub™ Movie Finder</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,9 +16,33 @@
     </header>
 
     <main>
-        <h2>Discover Your Next Movie</h2>
-        <p>Explore African and international cinema.</p>
+        <section class="search-section">
+            <h2>Discover Your Next Movie</h2>
+            <p>Explore African and international cinema.</p>
+
+            <form id="search-form">
+                <input
+                    type="search"
+                    id="movie-search"
+                    placeholder="Search for a movie..."
+                    aria-label="Search for a movie"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="results-section">
+            <h2>Movie Results</h2>
+            <div id="movie-results" aria-live="polite">
+                <p>Search for a movie to get started.</p>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <p>© 2026 LT Hub™. All rights reserved.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
